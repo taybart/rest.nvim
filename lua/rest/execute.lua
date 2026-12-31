@@ -213,8 +213,7 @@ function _MODULE.export(args)
     if v == "" then table.remove(output, i) end
   end
   vim.ui.select(output, {
-  prompt = "export to:", 
-  prompt_chars = ">"
+  prompt = "export to:"
   }, function(choice) return _MODULE.export_language(choice) end)
 end
 return _MODULE

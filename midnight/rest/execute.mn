@@ -214,6 +214,5 @@ module function export(args) {
   }
   vim.ui.select(output, {
     prompt = 'export to:',
-    prompt_chars = '>',
   }, (choice) -> export_language(choice))
 }
